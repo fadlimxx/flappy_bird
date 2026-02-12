@@ -1,9 +1,11 @@
 import 'dart:convert';
 
+import 'package:flame/game.dart';
 import 'package:flutter/material.dart';
 import 'package:web_socket_channel/web_socket_channel.dart';
+import 'package:flutter_client/flappy_game.dart';
 
-void main() => runApp(const MyApp());
+void main() => runApp(GameWidget(game: FlappyGame()));
 
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
